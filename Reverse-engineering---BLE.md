@@ -1,0 +1,1 @@
+Direct communication between the app and the Luba is possible using BLE (Bluetooth Low Energy).
