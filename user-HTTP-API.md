@@ -6,6 +6,8 @@ The base path for all endpoints is `https://domestic.mammotion.com/user-server/v
 
 The body for POST/PUT requests is JSON unless otherwise specified.
 
+Most of this information is extracted from the `com.agilexrobotics.api` package of the APK.
+
 # Endpoints
 
 ## POST `/user/oauth/token` (login)
@@ -142,3 +144,9 @@ Response body (if logged in):
     "msg": "Request success"
 }
 ```
+
+## 
+
+## ? `/monofile/upload`
+
+## ? `/multifile/upload`
