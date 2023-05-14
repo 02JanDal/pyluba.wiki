@@ -34,9 +34,9 @@ C4Context
 
 That is:
 
-* The App can communicate directly with the Luba using BLE (Bluetooth Low Energy)
-* When out of Bluetooth-range, it may also be possible to communicate locally using MQTT (not confirmed)
+* The App can communicate directly with the Luba using [BLE](https://github.com/02JanDal/pyluba/wiki/BLE) (Bluetooth Low Energy)
+* When out of Bluetooth-range, it may also be possible to communicate locally using [MQTT](https://github.com/02JanDal/pyluba/wiki/MQTT) (not confirmed)
 * Mammotion provides two REST APIs:
-  * `user-service` for managing users accounts and logging in
-  * `device-service` for managing tasks, jobs, etc.
-* Finally, it is possible to control the Luba remotely using MQTT via the Alibaba Cloud
+  * [`user`](https://github.com/02JanDal/pyluba/wiki/user-HTTP-API) for managing users accounts and logging in
+  * [`device`](https://github.com/02JanDal/pyluba/wiki/device-HTTP-API) for managing tasks, jobs, etc.
+* Finally, it is possible to control the Luba remotely using [MQTT](https://github.com/02JanDal/pyluba/wiki/MQTT) via the Alibaba Cloud
