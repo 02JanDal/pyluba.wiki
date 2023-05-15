@@ -21,7 +21,6 @@ So far, these communication pathways have been identified:
 
 ```mermaid
 C4Context
-    title Overview of Luba communication
     System(App, "App")
     System(Luba, "Luba")
     System(Mammotion, "Mammotion")
