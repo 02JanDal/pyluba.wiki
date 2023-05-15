@@ -15,6 +15,8 @@ The Mammotion app is, luckily, quite "chatty" in the logs. Using logcat (for exa
 
 # Communication pathways
 
+The Luba listens on UDP port 5000 ([unknown protocol](https://github.com/02JanDal/pyluba/wiki/Unknown-protocol-on-port-5000)) and 5683 ([CoAP](https://github.com/02JanDal/pyluba/wiki/CoAP)).
+
 So far, these communication pathways have been identified:
 
 ```mermaid
@@ -24,17 +26,18 @@ C4Context
     System(Luba, "Luba")
     System(Mammotion, "Mammotion")
     System(AlibabaIoT, "Alibaba Cloud IoT")
-    Rel(App, Luba, "Local control", "BLE/MQTT")
+    BiRel(App, Luba, "Local control", "BLE/MQTT/CoAP")
     Rel(App, Mammotion, "Login", "HTTP")
     Rel(App, Mammotion, "Manage tasks, jobs, etc.", "HTTP")
-    Rel(Luba, AlibabaIoT, "Remote control", "MQTT")
-    Rel(App, AlibabaIoT, "Remote control", "MQTT")
+    BiRel(Luba, AlibabaIoT, "Remote control", "MQTT")
+    BiRel(App, AlibabaIoT, "Remote control", "MQTT")
     UpdateLayoutConfig($c4ShapeInRow="2", $c4BoundaryInRow="2")
 ```
 
 That is:
 
 * The App can communicate directly with the Luba using [BLE](https://github.com/02JanDal/pyluba/wiki/BLE) (Bluetooth Low Energy)
+* Additionally, the app seems to communicate with the Luba using [CoAP](https://github.com/02JanDal/pyluba/wiki/CoAP)
 * When out of Bluetooth-range, it may also be possible to communicate locally using [MQTT](https://github.com/02JanDal/pyluba/wiki/MQTT) (not confirmed)
 * Mammotion provides two REST APIs:
   * [`user`](https://github.com/02JanDal/pyluba/wiki/user-HTTP-API) for managing users accounts and logging in
