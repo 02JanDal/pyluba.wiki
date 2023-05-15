@@ -1,6 +1,8 @@
 Welcome to the pyluba wiki!
 
-For information on how to help reverse engineering: [Reverse engineering](https://github.com/02JanDal/pyluba/wiki/Reverse-engineering)
+For how to help: [Helping](https://github.com/02JanDal/pyluba/wiki/Helping)
+
+For information on how to do the reverse engineering: [Reverse engineering](https://github.com/02JanDal/pyluba/wiki/Reverse-engineering)
 
 For the available protocols:
 
