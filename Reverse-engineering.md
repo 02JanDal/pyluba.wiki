@@ -2,16 +2,22 @@ These pages contain some documentation about the reverse engineering progress.
 
 Reverse engineering is a lot of work, so any help is appreciated. Feel free to add to this wiki.
 
-# Tips on Android
+# Tips
 
-## Logs
+## Android
+
+### Logs
 
 The Mammotion app is, luckily, quite "chatty" in the logs. Using logcat (for example in Android Studio) and the filter `process:com.agilexrobotics` you can follow the output of the app while using it.
 
-## Decompiling
+### Decompiling
 
 1. Download the `.apk` (Google `download apk`) for the app ("Mammotion", `com.agilexrobotics`)
 2. Go to `javadecompilers.com`, upload the APK, let it do its thing, download the result
+
+## Protobufs
+
+Tools to reverse engineer protobuf definitions: [protobuf-inspector](https://github.com/mildsunrise/protobuf-inspector), [pbtk](https://github.com/marin-m/pbtk)
 
 # Communication pathways
 
