@@ -6,6 +6,8 @@ _note: currently unknown if the Luba actually supports local MQTT, it does not e
 
 _TODO_
 
+Possibly relevant: https://static-aliyun-doc.oss-cn-hangzhou.aliyuncs.com/download%2Fpdf%2F145493%2FDevice_Access_intl_en-US.pdf
+
 # Topics
 
 _TODO_
