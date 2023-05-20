@@ -10,7 +10,7 @@ See for example: https://static-aliyun-doc.oss-cn-hangzhou.aliyuncs.com/download
 
 To connect, you must retrieve your `product key`, `device name`, and `device secret`. You can do so by starting the app on Android while viewing logs with `logcat` and looking for the line containing `getSaveMobileTriple()`. The line will contain a JSON array of objects, one of which has `"host": "eu-central-1.api-iot.aliyuncs.com"`. Use the values of `pk`, `dn`, and `ds` of that object.
 
-Next, choose a client ID. Avoid using `device_name + "&" + product_key`, as that is the client ID used by the app. It is currently unknown if there are any restrictions, but to be safe it's likely best to just use alphanumeric characters and no more than 64.
+Next, choose a client ID. It is currently unknown if there are any restrictions, but to be safe it's likely best to just use alphanumeric characters and no more than 64.
 
 Construct the full client ID by appending `|securemode=2,signmethod=hmacsha1|` to the client ID you chose, and use that to connect.
 
@@ -32,6 +32,8 @@ mqtt_password = hmac.new(
     hashlib.sha1
 ).hexdigest()
 ```
+
+**Note:** While the app is open then "your" client, and presumable the app as well, gets continually disconnected. Likely because the app and your client are fighting over the connection. Currently unknown if it is possible to work around this.
 
 # Topics
 
